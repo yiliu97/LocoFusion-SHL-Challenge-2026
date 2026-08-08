@@ -1,0 +1,8 @@
+# FroST -- SHL recognition challenge 2026 (frozen MantisV2 pipeline, team LocoFusion)
+numpy
+pandas
+scikit-learn
+matplotlib
+torch                 # >= 2.x; a CUDA build is strongly recommended
+transformers          # required by mantis-tsfm
+mantis-tsfm           # frozen MantisV2 time-series foundation model

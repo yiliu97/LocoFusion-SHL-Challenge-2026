@@ -1,0 +1,11 @@
+# dataset files (downloaded separately, see data/README.md)
+data/train/
+data/validation/
+data/test/
+
+# pipeline results
+results/
+
+# python
+__pycache__/
+*.pyc
